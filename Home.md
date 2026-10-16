@@ -1,12 +1,28 @@
 # Q-Marauder user guide
 
-Q-Marauder runs a Debian wireless lab and a separate portrait touchscreen application on the Arduino UNO Q. The project is an alpha; feature names do not imply complete Marauder, ChimeraBLE or Unified Blue parity.
+A Debian wireless lab and a 320 × 480 portrait touch console on Arduino UNO Q.
+Choose the handheld TFT or an external monitor; both share one service and local
+session archive. This is an alpha with a documented feature support matrix.
 
-- [Installation and first boot](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/GETTING-STARTED.md)
-- [Bill of materials](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BOM.md)
-- [BLE discovery, pairing and GATT](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BLE.md)
-- [Feature support and validation](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BLE-PARITY.md)
-- [Lab radio setup](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/LAB.md)
-- [Latest release](https://github.com/valleytechsolutions/Q-Marauder/releases)
+| Start here | Guide |
+| --- | --- |
+| Assemble and install | [Installation](https://github.com/valleytechsolutions/Q-Marauder/wiki/Installation) |
+| Use the handheld | [Portrait touchscreen](https://github.com/valleytechsolutions/Q-Marauder/wiki/Portrait-touchscreen) |
+| Scan, pair and inspect | [BLE Lab](https://github.com/valleytechsolutions/Q-Marauder/wiki/BLE-Lab) |
+| Understand alerts | [Detection and capture](https://github.com/valleytechsolutions/Q-Marauder/wiki/Detection-and-capture) |
+| Use an HDMI monitor | [Desktop lab](https://github.com/valleytechsolutions/Q-Marauder/wiki/Desktop-lab) |
+| Choose a battery/UPS | [Power and BOM](https://github.com/valleytechsolutions/Q-Marauder/wiki/Power-and-BOM) |
+| Fix common problems | [Troubleshooting](https://github.com/valleytechsolutions/Q-Marauder/wiki/Troubleshooting) |
 
-Keep captures and test-device identifiers local. The application never uploads observations automatically.
+![Actual UNO Q and shield assembly](https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/uno-q-shield-side.webp)
+
+The photograph shows the actual development assembly. It does not certify every
+AliExpress shield with a similar appearance.
+
+[Downloads](https://github.com/valleytechsolutions/Q-Marauder/releases) ·
+[Feature support](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BLE-PARITY.md) ·
+[Source and issues](https://github.com/valleytechsolutions/Q-Marauder)
+
+The MIT application uses independently implemented Linux backends. Upstream names
+acknowledge inspiration; complete Marauder, ChimeraBLE and Unified Blue parity is
+not claimed. Captures and device identifiers stay local unless you export/share them.
