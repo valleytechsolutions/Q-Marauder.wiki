@@ -9,8 +9,8 @@ MCU sketch for the TFT. It does **not** erase the OS or use ESP32 flash offsets.
 4. Put Google's Platform-Tools in `.tools/platform-tools`, or use an installed `adb`.
 5. Connect the board directly to the Windows PC with a data-capable USB cable.
 6. Double-click `Install-QMarauder.cmd`. Keep power connected through the build and upload.
-7. If prompted, choose upright portrait orientation with USB at the bottom, then
-   press and release the three touch calibration targets.
+7. Hold USB at the bottom. The BWM logo and animated loader open the menu without
+   setup taps. Saved touch settings restore silently; manual adjustment is in Settings.
 8. Run `scripts/Enable-BLELab.cmd` once for Debian's D-Bus bindings.
 9. Run `scripts/Enable-LabRadio.cmd` → **1** for BLE packet capture. Existing helper
    installs must be updated too. No Wi-Fi lab profile is needed for BLE capture.

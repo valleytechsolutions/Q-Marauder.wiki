@@ -4,6 +4,21 @@ Hold the board with USB at the bottom. Tap a card and release; dragging off the
 card cancels that press. Four large rows fit on each page. BACK, PREV and NEXT
 remain at the bottom, with disabled page controls inactive.
 
+## Startup
+
+The supplied BWM logo and moving red loader open the menu without automatic
+orientation or calibration prompts. The reference profile works locally; your
+saved orientation, touch map and theme restore when the Linux console connects.
+Live radio tools require the console to be running.
+
+![BWM loading screen rendered from the MCU drawing code](https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/tft/bwm-boot.png)
+
+This image is a software render, not a physical TFT photograph. Use **Settings →
+Calibrate touch** to adjust touch, or **Settings → Screen orientation** to change
+the portrait layout. Choosing a new orientation then starts manual calibration.
+The owner confirmed the BWM loader, automatic menu entry and direct taps on the
+development shield. An MCU restart also preserved all three saved settings files.
+
 ## First useful operations
 
 - **WiFi → Scan APs:** wait for the scan, then tap a network for channel, signal and security.
