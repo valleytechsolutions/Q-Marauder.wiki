@@ -39,3 +39,11 @@ without vendor lookup; see [OUI instructions](https://github.com/valleytechsolut
 
 A WebUSB/ADB installer is technically a possible future frontend after first-board
 setup. No browser-only UNO Q OS flasher is shipped in this release.
+
+## Native network tools
+
+The current installer checks Nmap, Ping, iproute2 and GTK/WebKit desktop dependencies.
+On the TFT, use **Linux tools → Network tools**; on the desktop, use **Lab → Linux security tools**.
+The target keypad and Nmap results were confirmed on the physical TFT.
+[Network how-to](https://github.com/valleytechsolutions/Q-Marauder/wiki/Network-tools) ·
+[Current Kali-style scope](https://github.com/valleytechsolutions/Q-Marauder/wiki/Kali-style-toolkit).

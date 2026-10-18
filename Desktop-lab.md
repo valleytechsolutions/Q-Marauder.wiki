@@ -24,3 +24,11 @@ powered hub and its interface/profile rechecked.
 
 [Detailed desktop and hub guide](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/DESKTOP.md) ·
 [Power choices](https://github.com/valleytechsolutions/Q-Marauder/wiki/Power-and-BOM)
+
+## Native network tools
+
+The current installer checks Nmap, Ping, iproute2 and GTK/WebKit desktop dependencies.
+On the TFT, use **Linux tools → Network tools**; on the desktop, use **Lab → Linux security tools**.
+The target keypad and Nmap results were confirmed on the physical TFT.
+[Network how-to](https://github.com/valleytechsolutions/Q-Marauder/wiki/Network-tools) ·
+[Current Kali-style scope](https://github.com/valleytechsolutions/Q-Marauder/wiki/Kali-style-toolkit).

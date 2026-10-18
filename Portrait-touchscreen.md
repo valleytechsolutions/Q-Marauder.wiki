@@ -66,3 +66,11 @@ orientation and calibration are restored by the running Linux service.
 Watchlist editing and file export remain browser/desktop workflows. Continuous
 audio, BLE link-layer/connection sniffing and every upstream attack are not available on the TFT
 merely because a corresponding label appears in the menu.
+
+## Native network tools
+
+The current installer checks Nmap, Ping, iproute2 and GTK/WebKit desktop dependencies.
+On the TFT, use **Linux tools → Network tools**; on the desktop, use **Lab → Linux security tools**.
+The target keypad and Nmap results were confirmed on the physical TFT.
+[Network how-to](https://github.com/valleytechsolutions/Q-Marauder/wiki/Network-tools) ·
+[Current Kali-style scope](https://github.com/valleytechsolutions/Q-Marauder/wiki/Kali-style-toolkit).
