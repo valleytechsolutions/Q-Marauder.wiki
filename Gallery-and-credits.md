@@ -34,3 +34,19 @@ behind the build, including:
 Credits do not imply endorsement or full feature parity. The MIT application grant
 does not relicense dependencies, registries or artwork; see the
 [third-party notices](https://github.com/valleytechsolutions/Q-Marauder/blob/main/THIRD_PARTY_NOTICES.md).
+
+## Saved capture analysis
+
+The current installer includes Debian TShark and Wireshark. Update both the app
+and TFT; existing installations can add missing packages using
+**scripts/Enable-NetworkTools.cmd**.
+
+On the TFT, open **Linux tools → Packet analysis → Saved captures**, choose a
+capture and tap **USE**. Run Capture summary, Protocol breakdown or Packet list;
+tap result rows for details. The owner confirmed selection/details on the physical
+screen. On the desktop, choose **PCAP source** and **Show tools → Packets / TShark**.
+The native Debian app's **Wireshark…** header button opens the full inspector.
+Physical native file-picker/HDMI acceptance remains outstanding.
+
+[Step-by-step how-to, limits and validation](https://github.com/valleytechsolutions/Q-Marauder/wiki/Packet-analysis) ·
+[Updated UI gallery](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/GALLERY.md) · [Project credits](https://github.com/valleytechsolutions/Q-Marauder/blob/main/CREDITS.md).

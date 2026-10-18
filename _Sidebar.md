@@ -14,3 +14,5 @@
 
 - [Nmap and network tools](https://github.com/valleytechsolutions/Q-Marauder/wiki/Network-tools)
 - [Kali-style toolkit status](https://github.com/valleytechsolutions/Q-Marauder/wiki/Kali-style-toolkit)
+
+- [Wireshark and TShark capture analysis](https://github.com/valleytechsolutions/Q-Marauder/wiki/Packet-analysis)

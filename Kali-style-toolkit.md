@@ -19,7 +19,7 @@ UNO Q compatibility or Q-Marauder integration.
 | [BlueZ](https://www.bluez.org/) | **Integrated:** BLE discovery, pairing, GATT workflows, controller/cache reports and BR/EDR discovery. Existing device tests include the owner's Flipper. | Positive Classic discovery/SDP tests, emulation/proxy and wider device coverage. [BLE status](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BLE-PARITY.md). |
 | [NetworkManager](https://networkmanager.dev/) / [iw](https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html) | **Integrated:** AP surveys, security/channel summaries, changes between surveys and radio diagnostics. | These are managed-radio observations; they do not supply full monitor/injection capability. |
 | [iputils](https://github.com/iputils/iputils) / [iproute2](https://www.kernel.org/pub/linux/utils/net/iproute2/) | **Integrated and board-tested:** Ping, IPv4 routing table and neighbor cache. | DNS, route tracing and socket inventory are sensible next additions. |
-| [Wireshark / TShark](https://www.wireshark.org/) | **Export-compatible:** Q-Marauder saves radiotap Wi-Fi and received HCI advertising PCAPs for external analysis. | Wireshark desktop launch and shared TShark report workflows are not integrated yet. Export compatibility is not a Wireshark port. |
+| [Wireshark / TShark](https://www.wireshark.org/) | **Integrated:** three shared offline TShark profiles, saved-capture selection, protocol/packet reports, history and exports. Native app includes a Wireshark file launcher. | Board-tested with BLE HCI and Wi-Fi radiotap captures; TFT capture selection/details confirmed. Physical native file-picker/HDMI acceptance remains. Shared custom filters and PCAPNG import are not implemented. [How-to](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/PACKET-ANALYSIS.md). |
 | [tcpdump](https://www.tcpdump.org/) | **Not integrated as a command backend.** Existing bounded capture uses Q-Marauder's own helper. | Managed-interface capture profiles and shared packet summaries, with explicit interface selection. |
 | [Aircrack-ng](https://www.aircrack-ng.org/) | **Research/validation dependency only.** Its toolkit is not exposed as a complete app workflow. | Capture preparation, offline analysis and any active-radio workflows need separate integration and adapter tests. Injection is unverified on this build. |
 | [Kismet](https://www.kismetwireless.net/) | **Planned.** | Data-source support, package/build validation, local event integration, resource limits and TFT summaries. |
@@ -47,8 +47,8 @@ available to the handheld.
 
 ## Rollout order
 
-1. Ship the native Nmap/network profiles alongside the existing Wi-Fi/BLE workflows.
-2. Add saved-PCAP analysis with TShark and a desktop packet-inspector handoff.
+1. **Delivered:** native Nmap/network profiles alongside the existing Wi-Fi/BLE workflows.
+2. **Delivered:** saved-PCAP analysis with TShark and a native Wireshark launcher. Complete physical desktop acceptance next.
 3. Add DNS, route tracing and selected-interface LAN discovery.
 4. Add further Wi-Fi backends only after monitor reception, injection and cleanup
    are demonstrated on supported adapters. Keep their evidence separate.

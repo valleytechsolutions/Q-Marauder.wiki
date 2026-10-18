@@ -7,7 +7,7 @@ is no separate Nmap build running inside the display microcontroller.
 ## Install
 
 The current **Install-QMarauder.cmd** checks and installs Nmap, iputils-ping,
-iproute2 and the GTK/WebKit bindings for the desktop app. Debian may ask for the
+iproute2, TShark/Wireshark and the GTK/WebKit bindings for the desktop app. Debian may ask for the
 board password in the installer window. Internet access is needed for missing
 packages. Existing installed packages are kept; this is not a distribution upgrade.
 
