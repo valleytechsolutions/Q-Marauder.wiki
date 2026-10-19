@@ -10,7 +10,7 @@
 | Battery or AC UPS | Untethered operation or outage tolerance |
 | Enclosure, standoffs, strain relief | Portable assembly |
 
-[Full BOM and actual assembly photos](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BOM.md)
+[Full BOM and hardware compatibility notes](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BOM.md)
 
 ## Suggested power direction
 

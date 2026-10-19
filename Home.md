@@ -20,10 +20,17 @@ session archive. This is an alpha with a documented feature support matrix.
 | Choose a battery/UPS | [Power and BOM](https://github.com/valleytechsolutions/Q-Marauder/wiki/Power-and-BOM) |
 | Fix common problems | [Troubleshooting](https://github.com/valleytechsolutions/Q-Marauder/wiki/Troubleshooting) |
 
-![Actual UNO Q and shield assembly](https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/uno-q-shield-side.webp)
+<table>
+  <tr><th>Portrait touchscreen</th><th>Desktop workspace</th></tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/tft/packet-tools.png" width="240" alt="Portrait packet-analysis menu rendered from the current firmware"></td>
+    <td><img src="https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/desktop-packet-analysis.png" width="680" alt="Running Q-Marauder browser workspace with TShark tools and a protocol report"></td>
+  </tr>
+</table>
 
-The photograph shows the actual development assembly. It does not certify every
-AliExpress shield with a similar appearance.
+The portrait image is rendered from the TFT firmware; the desktop image is an
+actual browser screenshot. See the [UI gallery](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/GALLERY.md)
+for more interface views and image provenance.
 
 [Downloads](https://github.com/valleytechsolutions/Q-Marauder/releases) ·
 [Feature support](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BLE-PARITY.md) ·
