@@ -1,5 +1,7 @@
 # Installation
 
+[Hardware checklist and Windows setup on Valleytech](https://valleytechsolutions.tech/pages/q-marauder) · [Full bill of materials](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BOM.md)
+
 Q-Marauder installs on Arduino's existing Debian system and uploads a separate
 MCU sketch for the TFT. It does **not** erase the OS or use ESP32 flash offsets.
 
@@ -27,9 +29,11 @@ For an application-only update from PowerShell in the extracted source folder:
 .\scripts\Install-Windows.ps1 -AppOnly
 ```
 
-After reboot, `Start-QMarauder.cmd` starts the PC-tethered console. The desktop
-launcher can start it from XFCE. Unattended handheld boot needs the separately
-documented boot-service setup; installation alone does not enable that service.
+The Windows installer enables standalone boot. After power-up, wait for the green
+connection dot and use the touchscreen; `Start-QMarauder.cmd` is only needed to
+reopen the PC browser. Older installations can run `Repair-Startup.cmd` once to
+update the Linux app and enable its boot service, without reflashing the display.
+BACK from a results screen stops its job; another task starts after radio cleanup.
 
 The OUI database downloads once if absent. Offline installation still runs scans
 without vendor lookup; see [OUI instructions](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/OUI.md).

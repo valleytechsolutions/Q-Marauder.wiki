@@ -2,6 +2,8 @@
 
 | Symptom | What to check |
 | --- | --- |
+| Linux offline after boot | Run `Repair-Startup.cmd` once and enter the board password in its terminal. Check `systemctl status q-marauder` and `journalctl -u q-marauder -u arduino-router -b`. Wait for the green connection dot. |
+| Previous task is still busy | Update both app and TFT firmware. BACK from results stops the job; a new task waits for its radio cleanup, then starts. Bounded packet captures can take a few seconds to release resources. |
 | White or blank TFT | Check the exact shield/pinout, running MCU sketch and Linux bridge. Use `Repair-Display.cmd` for an already working installation; do not erase Debian. |
 | Text mirrored or upside down | Restore the saved software orientation; USB belongs at the bottom. Do not randomly change MADCTL bits on a working clone panel. |
 | Touch inaccurate | Settings → Calibrate touch. Press/release each circle, without holding through the next target. |
