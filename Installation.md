@@ -13,10 +13,9 @@ MCU sketch for the TFT. It does **not** erase the OS or use ESP32 flash offsets.
 6. Double-click `Install-QMarauder.cmd`. Keep power connected through the build and upload.
 7. Hold USB at the bottom. The BWM logo and animated loader open the menu without
    setup taps. Saved touch settings restore silently; manual adjustment is in Settings.
-8. Run `scripts/Enable-BLELab.cmd` once for Debian's D-Bus bindings.
-9. Run `scripts/Enable-LabRadio.cmd` → **1** for BLE packet capture. Existing helper
-   installs must be updated too. No Wi-Fi lab profile is needed for BLE capture.
-10. For Wi-Fi monitor jobs, attach a supported radio and choose **2** in that
+8. Core/BLE/network dependencies, BLE capture helper and boot startup are included.
+   The combined installer uses one administrator stage; no password per tool or boot.
+9. For Wi-Fi monitor jobs, attach a supported radio and choose **2** in `scripts/Enable-LabRadio.cmd`
     launcher to select your adapter and authorized AP; enter the Debian password locally.
 
 The display uploader accepts the tested **Zephyr 0.11.0-rc5** core. It stops if the
@@ -34,6 +33,15 @@ connection dot and use the touchscreen; `Start-QMarauder.cmd` is only needed to
 reopen the PC browser. Older installations can run `Repair-Startup.cmd` once to
 update the Linux app and enable its boot service, without reflashing the display.
 BACK from a results screen stops its job; another task starts after radio cleanup.
+
+**Home → Saved workflows** launches editable Radio, Host and Bluetooth recipes.
+Configure the ordered steps in **Lab → Saved workflows** in the browser, then run
+them from either UI. Completed steps survive cancellation and service restarts.
+[Workflow guide](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/WORKFLOWS.md).
+
+When installed packages and service definitions are already current, an app update
+reuses the existing boot service without administrator authentication. New system
+packages or service changes can still require one password at setup time.
 
 The OUI database downloads once if absent. Offline installation still runs scans
 without vendor lookup; see [OUI instructions](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/OUI.md).

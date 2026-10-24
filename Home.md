@@ -1,5 +1,7 @@
 # Q-Marauder user guide
 
+[Hardware checklist and Windows setup on Valleytech](https://valleytechsolutions.tech/pages/q-marauder) · [Full bill of materials](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/BOM.md)
+
 A Debian wireless lab and a 320 × 480 portrait touch console on Arduino UNO Q.
 Choose the handheld TFT or an external monitor; both share one service and local
 session archive. This is an alpha with a documented feature support matrix.
@@ -12,6 +14,7 @@ session archive. This is an alpha with a documented feature support matrix.
 | Scan, pair and inspect | [BLE Lab](https://github.com/valleytechsolutions/Q-Marauder/wiki/BLE-Lab) |
 | Analyze saved Wi-Fi/BLE captures | [Wireshark and TShark](https://github.com/valleytechsolutions/Q-Marauder/wiki/Packet-analysis) |
 | Run Nmap and network diagnostics | [Network tools](https://github.com/valleytechsolutions/Q-Marauder/wiki/Network-tools) |
+| Build and launch saved assessments | [Saved workflows](https://github.com/valleytechsolutions/Q-Marauder/blob/main/docs/WORKFLOWS.md) |
 | Check Kali-style integration status | [Toolkit scope](https://github.com/valleytechsolutions/Q-Marauder/wiki/Kali-style-toolkit) |
 | Use Raspyjack-inspired wireless tools | [Linux radio tools](https://github.com/valleytechsolutions/Q-Marauder/wiki/Linux-radio-tools) |
 | Understand alerts | [Detection and capture](https://github.com/valleytechsolutions/Q-Marauder/wiki/Detection-and-capture) |
@@ -23,8 +26,8 @@ session archive. This is an alpha with a documented feature support matrix.
 <table>
   <tr><th>Portrait touchscreen</th><th>Desktop workspace</th></tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/tft/packet-tools.png" width="240" alt="Portrait packet-analysis menu rendered from the current firmware"></td>
-    <td><img src="https://raw.githubusercontent.com/valleytechsolutions/Q-Marauder/main/docs/images/desktop-packet-analysis.png" width="680" alt="Running Q-Marauder browser workspace with TShark tools and a protocol report"></td>
+    <td><img src="https://github.com/valleytechsolutions/Q-Marauder/raw/branch/main/docs/images/tft/packet-tools.png" width="240" alt="Portrait packet-analysis menu rendered from the current firmware"></td>
+    <td><img src="https://github.com/valleytechsolutions/Q-Marauder/raw/branch/main/docs/images/desktop-packet-analysis.png" width="680" alt="Running Q-Marauder browser workspace with TShark tools and a protocol report"></td>
   </tr>
 </table>
 
